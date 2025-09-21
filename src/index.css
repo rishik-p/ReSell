@@ -1,0 +1,140 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Student Marketplace Design System - Modern, vibrant, student-friendly */
+
+@layer base {
+  :root {
+    /* Light theme - Clean and vibrant */
+    --background: 0 0% 100%;
+    --foreground: 224 64% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 224 64% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 224 64% 12%;
+
+    /* Primary - Deep blue gradient theme */
+    --primary: 224 76% 48%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 224 76% 42%;
+
+    /* Secondary - Light purple accent */
+    --secondary: 252 40% 95%;
+    --secondary-foreground: 224 64% 12%;
+
+    --muted: 220 14% 96%;
+    --muted-foreground: 220 9% 46%;
+
+    /* Accent - Orange for CTAs and highlights */
+    --accent: 31 82% 56%;
+    --accent-foreground: 0 0% 100%;
+    --accent-hover: 31 82% 50%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 224 76% 48%;
+
+    /* Custom marketplace tokens */
+    --gradient-primary: linear-gradient(135deg, hsl(224, 76%, 48%), hsl(262, 76%, 48%));
+    --gradient-card: linear-gradient(145deg, hsl(0, 0%, 100%), hsl(220, 14%, 98%));
+    --shadow-card: 0 4px 12px -2px hsl(224, 76%, 48%, 0.08);
+    --shadow-hover: 0 8px 24px -4px hsl(224, 76%, 48%, 0.16);
+
+    /* Success states for marketplace */
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+
+    /* Product price highlight */
+    --price: 142 86% 28%;
+    --price-foreground: 0 0% 100%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark theme - Deep and modern */
+    --background: 224 71% 4%;
+    --foreground: 213 31% 91%;
+
+    --card: 224 71% 6%;
+    --card-foreground: 213 31% 91%;
+
+    --popover: 224 71% 6%;
+    --popover-foreground: 213 31% 91%;
+
+    /* Dark theme primary - Bright blue */
+    --primary: 224 76% 58%;
+    --primary-foreground: 224 71% 4%;
+    --primary-hover: 224 76% 52%;
+
+    --secondary: 224 71% 8%;
+    --secondary-foreground: 213 31% 91%;
+
+    --muted: 223 47% 11%;
+    --muted-foreground: 215 20% 65%;
+
+    /* Dark theme accent - Bright orange */
+    --accent: 31 82% 56%;
+    --accent-foreground: 224 71% 4%;
+    --accent-hover: 31 82% 50%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 213 31% 91%;
+
+    --border: 223 47% 11%;
+    --input: 223 47% 11%;
+    --ring: 224 76% 58%;
+
+    /* Dark theme custom tokens */
+    --gradient-primary: linear-gradient(135deg, hsl(224, 76%, 58%), hsl(262, 76%, 58%));
+    --gradient-card: linear-gradient(145deg, hsl(224, 71%, 6%), hsl(223, 47%, 8%));
+    --shadow-card: 0 4px 12px -2px hsl(0, 0%, 0%, 0.3);
+    --shadow-hover: 0 8px 24px -4px hsl(0, 0%, 0%, 0.4);
+
+    --success: 142 76% 46%;
+    --success-foreground: 224 71% 4%;
+
+    --price: 142 86% 38%;
+    --price-foreground: 224 71% 4%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
